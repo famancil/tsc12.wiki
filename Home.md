@@ -1,0 +1,1 @@
+Welcome to the inf323-2018-1-group7 wiki!
